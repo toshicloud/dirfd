@@ -1,0 +1,25 @@
+[package]
+name = "toshi-dirfd"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.93"
+license = "Apache-2.0 OR MIT"
+authors = ["Toshi contributors"]
+repository = "https://github.com/toshicloud/dirfd"
+description = "Symlink-safe Unix directory-descriptor primitives with Linux openat2(RESOLVE_BENEATH), component-walk O_NOFOLLOW fallback, capped reads, and atomic writes"
+readme = "README.md"
+keywords = ["dirfd", "openat2", "security", "filesystem", "unix"]
+categories = ["filesystem", "os::unix-apis"]
+include = ["src/**", "tests/**", "Cargo.toml", "README.md", "LICENSE-*"]
+
+[dependencies]
+libc = "0.2"
+
+[lints.clippy]
+all = { level = "warn", priority = -1 }
+correctness = { level = "warn", priority = -1 }
+complexity = { level = "warn", priority = -1 }
+perf = { level = "warn", priority = -1 }
+style = { level = "warn", priority = -1 }
+dbg_macro = "warn"
+todo = "warn"
